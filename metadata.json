@@ -1,0 +1,6 @@
+{
+  "name": "NIKAN TECH",
+  "description": "پایگاه خبری تخصصی فناوری نیکان تک — پوشش لحظه‌ای اخبار اپل، سامسونگ، گوگل، هوش مصنوعی، پردازنده‌ها، مایکروسافت، بازی و فناوری فضایی با رابط فارسی RTL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
