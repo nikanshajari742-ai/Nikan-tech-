@@ -136,7 +136,7 @@ export async function analyzeArticleDeeply(
     config: {
       systemInstruction:
         'You are the Chief Technology Analyst at NIKAN TECH. Analyze ONLY the verified facts present in the provided news excerpt and well-established public engineering context. Never invent fake news facts, fake quotes, or fabricated specifications. Write exclusively in eloquent, authoritative Persian (Farsi).',
-      thinkingConfig: { thinkingLevel: ThinkingLevel.HIGH },
+     thinkingConfig: { thinkingLevel: ThinkingLevel.LOW }, 
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.OBJECT,
